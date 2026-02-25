@@ -1,0 +1,6 @@
+static/uploads/notifications/images/
+static/uploads/users/profile/
+venv/
+.env
+__pycache__/
+*.pyc
